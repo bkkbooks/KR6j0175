@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0175/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0175/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 孔雀王呪經
+  identifiers:
+    krp: KR6j0175
+    cbeta: T19n0988
+    cbeta_old_id: T19n0988
+    authorityid: CA0000617
+    json_key: T0988
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0988.xml
+    old_id: T19n0988
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0175_000-T.yaml, hash: 'sha256:5a0af2779cc42eff523aff60e98270ba3ac04eb36f86c91babb6c0fe5a48aaa0'}
+  - {seq: 1, filename: KR6j0175_001-T.yaml, hash: 'sha256:c44d52e96b76664beac4d22a9bf17f0791b0e07ada8f30510a31940d1df7ad30'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0175_000-T.markers.yaml, hash: 'sha256:2829c5c1540520a5b3ab8cda4a9c5cf1c7438a29ddc3bf750a88892d54d81935'}
+  - {seq: 1, role: markers, filename: assets/KR6j0175_001-T.markers.yaml, hash: 'sha256:f9399be0d3e21d7d01867bc50980f12d4700f7666664c573219f2dfb84fed4e4'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0175_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3541
+  label: 孔雀王呪經一卷妙辟印幢陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:d5f5614d68315e12f83ac7dc05aa216c5780d817b2ba227a4e2de67a5bd3268f
