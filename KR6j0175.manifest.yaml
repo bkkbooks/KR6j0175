@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0175_000.yaml, hash: 'sha256:5a0af2779cc42eff523aff60e98270ba3ac04eb36f86c91babb6c0fe5a48aaa0'}
-  - {seq: 1, filename: KR6j0175_001.yaml, hash: 'sha256:1bc77ab660ac0d6f6ee25385e2c3adf8034ea070c8af765f4e5b0bdf1a8cf08c'}
+  - {seq: 1, filename: KR6j0175_001.yaml, hash: 'sha256:c44d52e96b76664beac4d22a9bf17f0791b0e07ada8f30510a31940d1df7ad30'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0175_001.markers.yaml, hash: 'sha256:9df1cc13414bae6c89945e2802cfbc9ed9f153dc4570c0c2c59d40cdb402fe87'}
+  - {seq: 0, role: markers, filename: assets/KR6j0175_000.markers.yaml, hash: 'sha256:98774336e8c925cd36a88c3fc4c48e872cf5907d480c0155a339b9186db8f995'}
+  - {seq: 1, role: markers, filename: assets/KR6j0175_001.markers.yaml, hash: 'sha256:0fc89a00a13f00b1ba2e4593ae5e19198120d0b3f1d8e2c343b10b7a805bc406'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 孔雀王呪經一卷妙辟印幢陀羅尼經
   type: juan
   level: 1
-hash: sha256:b5c7fe2b2afcb59da77c11b7a46bd0dec70d0e287426fb0eb55d84f04a3dba76
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:044b26a60afe115ee5195e8e1f6e2123e5cd0afae2b0d3b5de41bc9201b6cc97
