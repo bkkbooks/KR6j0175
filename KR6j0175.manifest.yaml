@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0175/v1
 canonical_location: https://kanripo.org/bkk/KR6j0175/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 孔雀王呪經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0175_000.yaml, hash: 'sha256:5a0af2779cc42eff523aff60e98270ba3ac04eb36f86c91babb6c0fe5a48aaa0'}
-  - {seq: 1, filename: KR6j0175_001.yaml, hash: 'sha256:c44d52e96b76664beac4d22a9bf17f0791b0e07ada8f30510a31940d1df7ad30'}
+  - {seq: 1, filename: KR6j0175_001.yaml, hash: 'sha256:d21e0fc19f01d413c7a4387145431536459f521d3b76966cb38b6c87ef56fd42'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0175_000.markers.yaml, hash: 'sha256:98774336e8c925cd36a88c3fc4c48e872cf5907d480c0155a339b9186db8f995'}
-  - {seq: 1, role: markers, filename: assets/KR6j0175_001.markers.yaml, hash: 'sha256:0fc89a00a13f00b1ba2e4593ae5e19198120d0b3f1d8e2c343b10b7a805bc406'}
+  - {seq: 1, role: markers, filename: assets/KR6j0175_001.markers.yaml, hash: 'sha256:f9dd47b2f746bb921bc92b8015dabb6b29a3dac8659bb1c2f67b74e56ee0995d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 孔雀王呪經一卷妙辟印幢陀羅尼經
   type: juan
   level: 1
-hash: sha256:044b26a60afe115ee5195e8e1f6e2123e5cd0afae2b0d3b5de41bc9201b6cc97
+hash: sha256:bb9a3ab6f7f8cebaf4a92e87bce3762a38f3830d69c3fd33070c4deecdd5728e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
